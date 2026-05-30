@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Voting System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <h2>E-Voting System</h2>
+        <div>
+            <a href="#home">Home</a>
+        </div>
+    </div>
+
+    <!-- HOME -->
+    <section id="home" class="visible">
+        <div class="hero">
+            <h1>Welcome to the E-Voting System</h1>
+            <p>Secure | Fast | Reliable</p>
+            <a class="btn" href="#" id="startVotingBtn">Start Voting</a>
+        </div>
+    </section>
+
+    <!-- LOGIN -->
+    <section id="login">
+        <div class="form-card">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input type="text" name="username" placeholder="Enter Username" required>
+                <input type="text" name="cnic" placeholder="Enter CNIC" required>
+                <input type="password" name="password" placeholder="Enter Password" required>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- VOTE TYPE -->
+    <section id="voteselect">
+        <div class="vote-section">
+            <h2>Select Voting Type</h2>
+            <a class="vote-btn" href="#" id="presBtn">Presidential Voting</a>
+            <a class="vote-btn" href="#" id="natBtn">National Assembly Voting</a>
+            <a class="vote-btn" href="#" id="provBtn">Provincial Assembly Voting</a>
+        </div>
+    </section>
+
+    <!-- PRESIDENTIAL -->
+    <section id="presidential">
+        <div class="vote-section">
+            <h2>Presidential Voting</h2>
+            <form id="presForm">
+                <label class="vote-option"><input type="radio" name="pres" required> Candidate 1</label>
+                <label class="vote-option"><input type="radio" name="pres"> Candidate 2</label>
+                <label class="vote-option"><input type="radio" name="pres"> Candidate 3</label>
+                <label class="vote-option"><input type="radio" name="pres"> Candidate 4</label>
+                <label class="vote-option"><input type="radio" name="pres"> Candidate 5</label>
+                <button type="submit">Submit Vote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- NATIONAL -->
+    <section id="national">
+        <div class="vote-section">
+            <h2>National Assembly Voting</h2>
+            <form id="natForm">
+                <label class="vote-option"><input type="radio" name="nat" required> Candidate 1</label>
+                <label class="vote-option"><input type="radio" name="nat"> Candidate 2</label>
+                <label class="vote-option"><input type="radio" name="nat"> Candidate 3</label>
+                <label class="vote-option"><input type="radio" name="nat"> Candidate 4</label>
+                <label class="vote-option"><input type="radio" name="nat"> Candidate 5</label>
+                <button type="submit">Submit Vote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- PROVINCIAL -->
+    <section id="provincial">
+        <div class="vote-section">
+            <h2>Provincial Assembly Voting</h2>
+            <form id="provForm">
+                <label class="vote-option"><input type="radio" name="prov" required> Candidate 1</label>
+                <label class="vote-option"><input type="radio" name="prov"> Candidate 2</label>
+                <label class="vote-option"><input type="radio" name="prov"> Candidate 3</label>
+                <label class="vote-option"><input type="radio" name="prov"> Candidate 4</label>
+                <label class="vote-option"><input type="radio" name="prov"> Candidate 5</label>
+                <button type="submit">Submit Vote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- SUCCESS -->
+    <section id="success">
+        <div class="vote-section">
+            <h2>✔ Vote Successfully Submitted!</h2>
+            <p>Your vote has been recorded.</p>
+            <a class="btn" href="#" id="returnHomeBtn">Return Home</a>
+        </div>
+    </section>
+
+    <!-- ERROR -->
+    <section id="error">
+        <div class="vote-section">
+            <h2>❌ Error</h2>
+            <p>Login failed or already voted.</p>
+            <a class="btn" href="#" id="backHomeBtn">Back Home</a>
+        </div>
+    </section>
+
+    <!-- EXTERNAL JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+S
